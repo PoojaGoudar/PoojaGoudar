@@ -13,7 +13,7 @@
 
 ---
 
-## 01 — About Me
+## 01 - About Me
 
 I am fascinated by the questions that emerge at the intersection of artificial intelligence, mathematics and engineering.
 
