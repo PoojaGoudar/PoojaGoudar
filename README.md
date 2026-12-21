@@ -7,7 +7,6 @@
 
 *Understanding intelligence. Engineering possibilities.*
 
-[LinkedIn](https://www.linkedin.com/in/pooja-goudar-43a924280/) ·
 
 </div>
 
