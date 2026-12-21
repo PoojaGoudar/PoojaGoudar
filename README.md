@@ -3,54 +3,54 @@
 
 # POOJA GOUDAR
 
-### ARTIFICIAL INTELLIGENCE  ·  RESEARCH  ·  ENGINEERING
+### ARTIFICIAL INTELLIGENCE · RESEARCH · ENGINEERING
 
 *Understanding intelligence. Engineering possibilities.*
 
-[LinkedIn](https://www.linkedin.com/in/pooja-goudar-43a924280/) &nbsp;·&nbsp; [GitHub](https://github.com/PoojaGoudar)
+[LinkedIn](https://www.linkedin.com/in/pooja-goudar-43a924280/) · [GitHub](https://github.com/PoojaGoudar)
 
 </div>
 
 ---
 
-## 01 — Perspective
+## 01 — About Me
 
-I am drawn to questions at the intersection of artificial intelligence, mathematics and engineering.
+I am fascinated by the questions that emerge at the intersection of artificial intelligence, mathematics and engineering.
 
-**How do models learn? Why do certain architectures work? Where do they fail? And what does it take to turn an interesting idea into a reliable system?**
+**How do models learn? Why do certain architectures work? Where do they fail? And how can I turn an interesting idea into a reliable, working system?**
 
-My interests centre on understanding intelligent systems from the inside out — exploring the algorithms, architectures and principles behind them, then translating that understanding into practical implementations.
+I enjoy understanding intelligent systems from the inside out — exploring the algorithms, architectures and principles behind them, experimenting with ideas, and translating what I learn into practical implementations.
 
-I enjoy approaching problems through curiosity, mathematical reasoning and experimentation. I value rigorous evaluation, reproducibility and understanding the limitations of a solution just as much as its successes.
+I approach technical problems with curiosity and a willingness to question assumptions. I find the process of investigating why something works just as interesting as making it work. I value rigorous evaluation, reproducibility and understanding limitations rather than simply chasing promising results.
 
-I am currently pursuing Computer Science (Honours) at **RV University**, with a specialization in **Artificial Intelligence, Machine Learning and Data Science**, and a minor in **FinTech**.
+I am currently pursuing Computer Science (Honours) at **RV University**, specializing in **Artificial Intelligence, Machine Learning and Data Science**, with a minor in **FinTech**.
 
 ---
 
-## 02 — Research Interests
+## 02 — What I Explore
 
-| Area | What interests me |
+| Field | Questions that interest me |
 |:--|:--|
-| **Artificial Intelligence** | Learning algorithms, intelligent behaviour and model capabilities |
-| **Deep Learning** | Neural architectures, representation learning and optimization |
-| **Generative AI** | Foundation models, attention mechanisms and emerging architectures |
-| **AI Research** | Experimental design, benchmarking, reproducibility and critical evaluation |
-| **Financial ML** | Time-series forecasting, quantitative modelling and financial applications |
-| **Reliable AI** | MLOps, model monitoring, deployment and lifecycle management |
+| **Artificial Intelligence** | How can machines learn, reason and solve increasingly complex problems? |
+| **Deep Learning** | How do neural architectures learn useful representations? |
+| **Generative AI** | What makes foundation models, attention mechanisms and generative architectures work? |
+| **AI Research** | How do I design meaningful experiments, evaluate hypotheses and distinguish genuine improvements from misleading results? |
+| **Financial ML** | How can machine learning capture patterns in financial time series while accounting for uncertainty and changing market conditions? |
+| **Reliable AI** | How do I make machine learning systems reproducible, monitorable and dependable beyond experimentation? |
 
 ---
 
-## 03 — Selected Work
+## 03 — What I've Built
 
-A selection of projects and engineering explorations.
+I enjoy taking technical ideas beyond theory and exploring what it takes to implement them.
 
 ### 01. Self-Healing ML Platform
 
 **MLOps · Machine Learning · Model Reliability**
 
-An end-to-end platform exploring how machine learning systems can monitor their own performance, detect data and model drift, evaluate candidate models and move through controlled model promotion and recovery workflows.
+I built an end-to-end MLOps platform exploring how machine learning systems can monitor their performance, detect data and model drift, evaluate candidate models, and move through controlled promotion and recovery workflows.
 
-*Focus: model lifecycle management, monitoring, automation and operational reliability.*
+Through this project, I explored model lifecycle management, automated monitoring, CI/CD and operational reliability.
 
 [Explore repository](https://github.com/PoojaGoudar/selfheal-mlops)
 
@@ -60,11 +60,11 @@ An end-to-end platform exploring how machine learning systems can monitor their 
 
 **Financial ML · Deep Learning · Time-Series Forecasting**
 
-An ongoing exploration of Bitcoin price forecasting through machine learning and deep-learning architectures.
+I am developing a Bitcoin forecasting research project to investigate how different machine learning and deep-learning architectures perform on financial time-series data.
 
-The project investigates feature engineering, sequence modelling, attention-based architectures, baseline comparisons and evaluation under chronological validation and backtesting.
+My experiments involve feature engineering, sequence modelling, attention-based architectures, baseline comparisons, chronological validation and backtesting.
 
-*Focus: architecture experimentation, quantitative evaluation and reproducible financial ML research.*
+I am particularly interested in understanding whether architectural changes produce meaningful improvements, how robust those improvements are, and how models behave outside their training data.
 
 ---
 
@@ -72,9 +72,9 @@ The project investigates feature engineering, sequence modelling, attention-base
 
 **Applied AI · Computer Vision · Accessibility**
 
-An applied AI project exploring sign-language recognition and the use of computer vision to support more accessible communication.
+I worked on an AI-based sign-language recognition project, exploring how computer vision and machine learning can contribute to more accessible communication.
 
-*Focus: machine learning applications and human-centred problem solving.*
+I am interested in the intersection of intelligent systems and practical human-centred applications.
 
 ---
 
@@ -82,9 +82,7 @@ An applied AI project exploring sign-language recognition and the use of compute
 
 **AI in Space · Predictive Modelling · Data Science**
 
-Work in a space research context involving data-driven satellite drag prediction and the application of machine learning to orbital prediction problems.
-
-*Focus: predictive modelling and scientific applications of AI.*
+I worked in a space research context involving satellite drag prediction, exploring the application of machine learning and data-driven methods to satellite trajectory-related problems.
 
 ---
 
@@ -92,25 +90,23 @@ Work in a space research context involving data-driven satellite drag prediction
 
 **Data Science · Exploratory Analysis · Business Intelligence**
 
-An exploration of e-commerce data, focusing on extracting meaningful patterns and insights from transactional datasets.
-
-*Focus: data analysis, interpretation and evidence-driven reasoning.*
+I explored e-commerce transactional data to investigate patterns, relationships and business insights through data analysis.
 
 ---
 
-## 04 — Engineering Toolkit
+## 04 — What I Work With
 
-Technologies I have worked with across my projects and technical explorations.
+Technologies and tools I have worked with across my projects and experiments.
 
-**Languages & Development**
+**Programming & Development**
 
 `Python` · `Git` · `GitHub`
 
-**Machine Learning & Data**
+**Machine Learning & Experiment Tracking**
 
 `DVC` · `MLflow`
 
-**Backend & Deployment**
+**Backend & Infrastructure**
 
 `FastAPI` · `Docker` · `Kubernetes`
 
@@ -120,34 +116,35 @@ Technologies I have worked with across my projects and technical explorations.
 
 ---
 
-## 05 — Currently Exploring
+## 05 — What I'm Learning
 
-- Investigating alternative architectures for financial time-series forecasting.
-- Studying attention mechanisms, neural networks and representation learning.
-- Exploring rigorous model evaluation, statistical validation and backtesting.
-- Building reliable, reproducible and deployable machine learning systems.
-- Strengthening the mathematical, algorithmic and theoretical foundations of computer science.
+There is always something deeper to understand. Some questions and areas I am currently spending time on:
+
+- Exploring alternative neural architectures for financial time-series forecasting.
+- Understanding attention mechanisms, representation learning and the mathematical foundations of deep learning.
+- Investigating rigorous model evaluation, statistical validation and backtesting.
+- Learning how to design reproducible experiments and communicate research findings.
+- Strengthening my foundations in algorithms, mathematics and computer science.
+- Understanding how to take machine learning research from an experiment to a reliable, deployable system.
 
 ---
 
-## 06 — Beyond the Code
+## 06 — Beyond Computer Science
 
-I enjoy exploring ideas beyond the boundaries of a single discipline.
+My curiosity rarely stays within one discipline.
 
-My curiosity extends to neuroscience, psychology, mathematics and the broader questions surrounding intelligence, learning and human cognition.
+I enjoy exploring neuroscience, psychology, mathematics and questions surrounding intelligence, learning and human cognition.
 
-I believe interdisciplinary thinking can lead to better questions — and better questions often lead to better engineering.
+I find interdisciplinary connections particularly interesting — sometimes an idea becomes clearer when approached through an entirely different field.
 
 ---
 
 <div align="center">
 
-**Curiosity drives the questions.  
-Rigour tests the answers.  
-Engineering brings the ideas to life.**
+*I would rather understand why something works than simply know that it does.*
 
 <br/>
 
-[LinkedIn](https://www.linkedin.com/in/pooja-goudar-43a924280/) &nbsp;·&nbsp; [GitHub](https://github.com/PoojaGoudar)
+[LinkedIn](https://www.linkedin.com/in/pooja-goudar-43a924280/) · [GitHub](https://github.com/PoojaGoudar)
 
 </div>
