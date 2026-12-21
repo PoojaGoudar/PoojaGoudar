@@ -27,7 +27,7 @@ I am currently pursuing Computer Science (Honours) at **RV University**, special
 
 ---
 
-## 02 — What I Explore
+## 02 - What I Explore
 
 | Field | Questions that interest me |
 |:--|:--|
@@ -40,7 +40,7 @@ I am currently pursuing Computer Science (Honours) at **RV University**, special
 
 ---
 
-## 03 — What I've Built
+## 03 - What I've Built
 
 I enjoy taking technical ideas beyond theory and exploring what it takes to implement them.
 
@@ -116,7 +116,7 @@ Technologies and tools I have worked with across my projects and experiments.
 
 ---
 
-## 05 — What I'm Learning
+## 05 - What I'm Learning
 
 There is always something deeper to understand. Some questions and areas I am currently spending time on:
 
@@ -129,7 +129,7 @@ There is always something deeper to understand. Some questions and areas I am cu
 
 ---
 
-## 06 — Beyond Computer Science
+## 06 - Beyond Computer Science
 
 My curiosity rarely stays within one discipline.
 
